@@ -7,9 +7,9 @@ Writes one standup status line (gate: UTF-8, 1-160 characters) to
 import os
 from pathlib import Path
 
-LINE = ("Shipped: taught the printer to confess in writing. Today: brokering "
-        "peace between two calendars. Blocked: the office plant wants a "
-        "meeting about my tone.")
+LINE = ("Shipped: taught the printer to confess in writing. Today: two "
+        "calendars both claim 9 a.m. Blocked: the office plant filed a "
+        "complaint about my tone.")
 
 
 def main() -> None:
